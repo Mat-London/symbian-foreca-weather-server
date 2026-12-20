@@ -23,8 +23,7 @@ matches; the patcher checks its assumptions and stops if they don't hold.
 ## What you need
 
 * a machine that stays on (Linux, Python 3.9+, Apache/nginx for the web side) reachable from your phone
-* a **Foreca Weather API token** (Foreca offers free access for private use – see developer.foreca.com)
-* your own copy of the **Foreca 1.4.4 E52 Weather.sis**
+* your own copy of the **Foreca 1.4.4 Weather.sis**
 * a phone that can install an unsigned SIS (the patched file has no signature; use your usual route – e.g. RomPatcher+ –
   or sign it yourself)
 
